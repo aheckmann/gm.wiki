@@ -1,0 +1,23 @@
+Extending gm with your own custom methods is easy. All that's necessary is adding your method to <code>gm.prototype</code>. For example, let's write a sepia extension which will give any image a nice "sepia":http://en.wikipedia.org/wiki/Sepia_tone#Sepia_toning tone.
+
+<pre><code>var gm = require("gm")
+gm.prototype.sepia = function(){
+  this.modulate(115, 0, 100).colorize(7, 21, 50)
+  return this
+}
+</code></pre>
+
+Hey, that looks pretty simple right? And you'd use it like so:
+
+<pre><code>gm("path/to/img.png")
+  .sepia()
+  .write("iLoveSepiaAndSoShouldYou.png", function(err){ ... })
+</code></pre>
+
+So let's take a looky at what's going on here. Within the sepia method, <code>this</code> refers to the current instance of gm so you have access to all of the other gm methods and extensions. We're just utilizing two built in <code>gm</code> methods here to get the effect we want. Notice also that we return <code>this</code>, which let's us retain the ability to continue chaining methods. We could return a little more elegantly too since, by convention, every method returns <code>this</code>:
+
+<pre><code>var gm = require("gm")
+gm.prototype.sepia = function(){
+  return this.modulate(115, 0, 100).colorize(7, 21, 50)
+}
+</code></pre>
