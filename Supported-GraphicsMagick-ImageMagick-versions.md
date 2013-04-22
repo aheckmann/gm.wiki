@@ -24,7 +24,7 @@
 
 ## Linux
 
-There are some differences between Linux and Mac OS X. Tests have been simplified so that they pass on Travis-CI. These tests can be viewed at: https://github.com/aheckmann/gm/commit/65673f887abd11405e5bfc9a451ea5fc5b6999ff.
+There are some differences between Linux and Mac OS X. Tests have been simplified so that they pass on Travis-CI. These test changes can be viewed at: <a href="https://github.com/aheckmann/gm/commit/65673f887abd11405e5bfc9a451ea5fc5b6999ff">65673f8</a>.
 
 <table>
 
@@ -41,7 +41,7 @@ There are some differences between Linux and Mac OS X. Tests have been simplifie
   <td>Ubuntu 12.04.2 Server (Travis)</td>
   <td>6.6.9-7</td>
   <td>1.3.12</td>
-  <td>Pass: https://github.com/aheckmann/gm/commit/65673f887abd11405e5bfc9a451ea5fc5b6999ff</td>
+  <td>Pass</td>
 </tr>
 
 </tbody></table>
