@@ -19,7 +19,12 @@
   <td>1.3.18</td>
   <td>Pass</td>
 </tr>
-
+<tr>
+  <td>10.7.5</td>
+  <td>6.7.5-7</td>
+  <td>1.3.13</td>
+  <td>Pass</td>
+</tr>
 </tbody></table>
 
 ## Linux
