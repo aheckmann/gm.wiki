@@ -43,5 +43,3 @@ There are some differences between Linux and Mac OS X. Tests have been simplifie
   <td>1.3.12</td>
   <td>65673f8</td>
 </tr>
-
-## Windows
