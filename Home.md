@@ -1,3 +1,5 @@
+## [[Project Scope]]
+
 ## Extending gm
 
 Using gm is fun! Head over to the [[Extending gm]] page to see how to customize it.
