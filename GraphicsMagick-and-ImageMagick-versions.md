@@ -11,7 +11,13 @@
 </tr></thead>
 
 <tbody>
-
+<tr>
+  <td>1.11.0</td>
+  <td>OSX 10.9DP4</td>
+  <td>6.8.6-3</td>
+  <td>1.3.18</td>
+  <td>Pass</td>
+</tr>
 <tr>
   <td>1.9.0</td>
   <td>OSX 10.8.3</td>
