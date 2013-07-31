@@ -1,4 +1,5 @@
-## [[Project Scope]]
+## Future / Roadmap
+[[Future]]
 
 ## Extending gm
 
