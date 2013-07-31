@@ -1,5 +1,4 @@
-## Future / Roadmap
-[[Future]]
+## [[Roadmap]]
 
 ## Extending gm
 
