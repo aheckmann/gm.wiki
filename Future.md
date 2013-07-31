@@ -1,10 +1,7 @@
-## See
-
-https://github.com/aheckmann/gm/tree/auto-orient
-
 ### Remove custom `autoOrient()`
 
 GraphicsMagick now supports `-auto-orient`.
+See: https://github.com/aheckmann/gm/tree/auto-orient
 
 ### Remove custom `thumb()`
 
