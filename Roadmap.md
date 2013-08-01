@@ -1,5 +1,9 @@
 ## For sure: 
 
+### Allow piping in data streams
+
+See: https://github.com/funraiseme/gim
+
 ### Remove custom `autoOrient()`
 
 GraphicsMagick now supports `-auto-orient`.
