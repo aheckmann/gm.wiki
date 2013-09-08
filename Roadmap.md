@@ -1,6 +1,15 @@
+This will be v2.
+
+## Prerequisites
+
+- Node v0.12 so we can drop v0.8 support
+- apt should include a newer version of graphicsmagick
+
 ## For sure: 
 
 ### Allow piping in data streams
+
+In other words, gm should be a duplex stream that is a wrapper around the child_process.spawn
 
 See: https://github.com/funraiseme/gim
 
