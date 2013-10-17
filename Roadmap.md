@@ -1,4 +1,4 @@
-This will be v2.
+See: [gm2](https://github.com/jonathanong/gm2)
 
 ## Prerequisites
 
