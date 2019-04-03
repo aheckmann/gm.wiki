@@ -1,1 +1,1 @@
-It works well on CentOS 6.x!! 
+ 
